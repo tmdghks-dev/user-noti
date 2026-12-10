@@ -1,0 +1,11 @@
+services:
+  mongodb:
+    image: mongo:8
+    ports:
+      - "27017:27017"
+
+  rabbitmq:
+    image: rabbitmq:4-management
+    ports:
+      - "5672:5672"   # 앱이 붙는 포트
+      - "15672:15672" # 관리 화면 (guest / guest)
